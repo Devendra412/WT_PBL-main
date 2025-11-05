@@ -6,7 +6,8 @@ import SearchBar from '../components/SearchBar';
 import JobCard from '../components/JobCard';
 import '../App.css';
 
-const API_URL = 'http://localhost:8080/api';
+const API_URL = 'http://3.88.158.15:8080/api';
+
 
 const AdminDashboard = () => {
   const [jobs, setJobs] = useState([]);
