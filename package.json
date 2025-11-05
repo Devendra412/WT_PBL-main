@@ -1,0 +1,22 @@
+{
+  "name": "main-project",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js",
+    "client": "npm run start --prefix client",
+    "install": "npm install --prefix client"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "nodemon": "^3.1.10",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^8.19.3",
+    "react-icons": "^5.5.0"
+  }
+}

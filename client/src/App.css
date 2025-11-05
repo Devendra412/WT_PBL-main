@@ -1,0 +1,576 @@
+/* General Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f5f5f5;
+}
+
+/* Top Navigation */
+.top-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo h1 {
+  color: #333;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #555;
+  font-size: 14px;
+  padding: 8px 12px;
+}
+
+.nav-links a.active {
+  color: #0066cc;
+  font-weight: bold;
+  border-bottom: 2px solid #0066cc;
+}
+
+/* Main Content Layout */
+.main-content {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+}
+
+/* Filters Section */
+.filters-section {
+  width: 250px;
+  background-color: #fff;
+  border-radius: 5px;
+  padding: 15px;
+}
+
+.filters-section h2 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.filter-category {
+  margin-bottom: 20px;
+}
+
+.filter-category h3 {
+  font-size: 14px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.filter-category h3:after {
+  content: '▼';
+  font-size: 10px;
+}
+
+.filter-category ul {
+  list-style: none;
+}
+
+.filter-category li {
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.filter-category label {
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.filter-category input[type="checkbox"] {
+  margin-right: 8px;
+}
+
+.filter-category .count {
+  margin-left: auto;
+  color: #888;
+  font-size: 12px;
+}
+
+/* Jobs Section */
+.jobs-section {
+  flex: 1;
+}
+
+.search-container {
+  margin-bottom: 15px;
+}
+
+.search-bar {
+  width: 100%;
+}
+
+.search-input {
+  position: relative;
+  width: 100%;
+}
+
+.search-input input {
+  width: 100%;
+  padding: 12px 15px;
+  border: none;
+  background-color: #e0e0e0;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.search-button {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #666;
+}
+
+/* Filter Tags */
+.filter-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.filter-tag {
+  background-color: #e6f2ff;
+  color: #0066cc;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+}
+
+.tag-content {
+  margin-right: 5px;
+}
+
+.remove-tag {
+  background: none;
+  border: none;
+  color: #0066cc;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.filter-buttons button {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.filter-buttons button.active {
+  background-color: #0066cc;
+  color: #fff;
+  border: 1px solid #0066cc;
+}
+
+/* Results Count */
+.results-count {
+  margin: 15px 0;
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Job Cards */
+.job-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.job-card {
+  background-color: #fff;
+  border-radius: 5px;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.job-info {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+}
+
+.job-main-info h3 {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.job-main-info h4 {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.job-main-info p {
+  font-size: 12px;
+  color: #777;
+  margin-bottom: 3px;
+}
+
+.job-date {
+  font-size: 11px;
+  color: #999;
+}
+
+.job-details {
+  text-align: right;
+}
+
+.job-details p {
+  font-size: 12px;
+  color: #777;
+  margin-bottom: 5px;
+}
+
+.job-logo {
+  margin-left: 15px;
+  display: flex;
+  align-items: center;
+}
+
+/* Add these CSS rules to your existing App.css file */
+
+/* Category Buttons */
+.category-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.category-buttons button {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.category-buttons button.active {
+  background-color: #0066cc;
+  color: #fff;
+  border: 1px solid #0066cc;
+}
+
+.category-buttons button:hover:not(.active) {
+  background-color: #f0f0f0;
+}
+
+/* Job Card Variations */
+.job-card.internships {
+  border-left: 4px solid #28a745; /* Green for internships */
+}
+
+.job-card.placements {
+  border-left: 4px solid #dc3545; /* Red for placements */
+}
+
+.job-card.industry-projects {
+  border-left: 4px solid #0066cc; /* Blue for industry projects */
+}
+
+/* Job Card Styles */
+.job-eligible {
+  color: #28a745;
+  font-weight: bold;
+  font-size: 12px;
+  margin-bottom: 3px;
+}
+
+/* Specific job-details styling for different categories */
+.job-card.internships .job-details p {
+  color: #28a745; /* Green text for internship details */
+}
+
+.job-card.placements .job-details p {
+  color: #dc3545; /* Red text for placement details */
+}
+
+/* Add these styles to your App.css file */
+
+/* Admin Dashboard Specific Styles */
+.admin-dashboard {
+  font-family: 'Arial', sans-serif;
+}
+
+/* Add button styling */
+.add-button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: background-color 0.3s;
+}
+
+.add-button:hover {
+  background-color: #45a049;
+}
+
+/* Modal Overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: #fff;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.modal-header h2 {
+  margin: 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.close-button {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #999;
+}
+
+.close-button:hover {
+  color: #333;
+}
+
+/* Form styles */
+form {
+  padding: 20px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-row {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.form-row .form-group {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #555;
+}
+
+input[type="text"],
+select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+input[type="text"]:focus,
+select:focus {
+  border-color: #4CAF50;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(76, 175, 80, 0.2);
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.cancel-button {
+  background-color: #f5f5f5;
+  color: #333;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 10px 16px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.submit-button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 16px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.cancel-button:hover {
+  background-color: #e5e5e5;
+}
+
+.submit-button:hover {
+  background-color: #45a049;
+}
+
+/* Search container modification to accommodate add button */
+.search-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+/* Make sure SearchBar component isn't 100% width */
+.search-container SearchBar {
+  flex: 1;
+}
+
+/* Add these new styles to your App.css */
+
+/* Job card container with actions */
+.job-card-container {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.job-card-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 8px;
+  background-color: #f9f9f9;
+  border-radius: 0 0 8px 8px;
+  border-top: 1px solid #eee;
+}
+
+.edit-button, .delete-button {
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+}
+
+.edit-button {
+  background-color: #4285f4;
+  color: white;
+}
+
+.delete-button {
+  background-color: #ea4335;
+  color: white;
+}
+
+.edit-button:hover {
+  background-color: #3367d6;
+}
+
+.delete-button:hover {
+  background-color: #d33426;
+}
+
+/* Loading and error states */
+.loading {
+  text-align: center;
+  padding: 40px;
+  font-size: 16px;
+  color: #666;
+}
+
+.error-message {
+  color: #ea4335;
+  margin-left: 10px;
+}
+
+/* Disabled button */
+button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+
+/* Add this to your App.css file */
+.success-message {
+  color: #155724;
+  background-color: #d4edda;
+  border-color: #c3e6cb;
+  padding: 0.75rem 1.25rem;
+  margin-bottom: 1rem;
+  border: 1px solid transparent;
+  border-radius: 0.25rem;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
